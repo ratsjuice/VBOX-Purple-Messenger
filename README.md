@@ -1,4 +1,6 @@
-\<p align="center">   \<img src="assets/Spanduk Neon Futuristik VBOX Purple Messenger.png" width="100%" alt="VBOX Purple Messenger - Download and Installation"> \</p>
+<p align="center">
+  <img src="assets/assets/Spanduk Neon Futuristik VBOX Purple Messenger.png" width="100%" alt="VBOX Purple Messenger - Download and Installation">
+</p>
 
 # 💜 VBOX PURPLE MESSENGER
 
@@ -154,7 +156,9 @@ VBOX dapat menjadi pilihan komunikasi untuk:
 
 ## 03 — Download & Installation
 
-\<p align="center">   \<img src="assets/Spanduk Neon Futuristik VBOX Purple Messenger.png" width="100%" alt="VBOX Purple Messenger - Download and Installation"> \</p>
+<p align="center">
+  <img src="assets/assets/Spanduk Neon Futuristik VBOX Purple Messenger.png" width="100%" alt="VBOX Purple Messenger - Download and Installation">
+</p>
 
 ## ⚡ HOW TO GET STARTED
 
