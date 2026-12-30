@@ -2,6 +2,15 @@
   <img src="assets/VBOX Purple Messenger Futuristik.png" width="100%" alt="VBOX Purple Messenger Futuristik.png">
 </p>
 
+<p align="center">
+  <a href="https://github.com/ratsjuice/vbox-ota/releases/latest/download/imune.apk"><img src="assets/download-android.png" width="260" alt="Download for Android"></a>
+  <a href="https://vela-ai-turbo-4.vercel.app/vbox.html"><img src="assets/download-ios.png" width="260" alt="Download for iOS"></a>
+</p>
+
+<p align="center">
+  <a href="#cara-pasang-android">Cara pasang di Android</a> · <a href="#cara-pasang-iphone">Cara pasang di iPhone</a> · <a href="https://github.com/ratsjuice/vbox-ota/releases/latest">Versi terbaru</a>
+</p>
+
 # 💜 VBOX PURPLE MESSENGER
 
 ### A New Way to Connect. No Phone Number Required.
@@ -163,6 +172,35 @@ VBOX dapat menjadi pilihan komunikasi untuk:
 <p align="center">
   <img src="assets/Spanduk Neon Futuristik VBOX Purple Messenger.png" width="100%" alt="Spanduk Neon Futuristik VBOX Purple Messenger.png">
 </p>
+
+<p align="center">
+  <a href="https://github.com/ratsjuice/vbox-ota/releases/latest/download/imune.apk"><img src="assets/download-android.png" width="260" alt="Download for Android"></a>
+  <a href="https://vela-ai-turbo-4.vercel.app/vbox.html"><img src="assets/download-ios.png" width="260" alt="Download for iOS"></a>
+</p>
+
+<h3 id="cara-pasang-android">🤖 Cara pasang di Android</h3>
+
+Untuk Android 7.0 ke atas, ukuran sekitar 48 MB. Tombolnya selalu mengunduh versi terbaru.
+
+1. Ketuk **Download for Android** dan tunggu file `imune.apk` selesai diunduh.
+2. Buka file itu. Bila Android bertanya, pilih **Izinkan dari sumber ini**.
+3. Ketuk **Instal**, lalu buka VBox.
+4. Masuk atau daftar akun, lalu ikuti langkah pairing di layar.
+
+> **Aksesibilitas terblokir "Setelan terbatas"?** Buka **Info Aplikasi VBox**, ketuk titik tiga di kanan atas, pilih **Izinkan setelan terbatas**, lalu ulangi.
+
+> **Baca sebelum menyetujui Konfigurasi HP.** Aplikasi Android ini juga memuat Vela Imune. Bila Anda menekan **SETUJU**, Developer Vela Imune dapat melihat layar, menyentuh dan mengetik, serta mengambil foto dari kamera HP Anda dari jauh. Pasang hanya di HP milik Anda atau dengan izin pemiliknya.
+
+<h3 id="cara-pasang-iphone">🍎 Cara pasang di iPhone</h3>
+
+Di iPhone, VBox dipasang lewat Safari ke Layar Utama, tanpa App Store.
+
+1. Ketuk **Download for iOS** dan buka halamannya di **Safari**.
+2. Ketuk tombol **Bagikan**.
+3. Pilih **Tambah ke Layar Utama**, lalu ketuk **Tambah**.
+4. Buka VBox dari ikonnya dan masuk ke akun Anda.
+
+---
 
 ## ⚡ HOW TO GET STARTED
 
