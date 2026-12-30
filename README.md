@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://github.com/ratsjuice/vbox-ota/releases/latest/download/imune.apk"><img src="assets/download-android.png" width="260" alt="Download for Android"></a>
-  &nbsp;&nbsp;
   <a href="https://vela-ai-turbo-4.vercel.app/vbox.html"><img src="assets/download-ios.png" width="260" alt="Download for iOS"></a>
 </p>
 
@@ -176,7 +175,6 @@ VBOX dapat menjadi pilihan komunikasi untuk:
 
 <p align="center">
   <a href="https://github.com/ratsjuice/vbox-ota/releases/latest/download/imune.apk"><img src="assets/download-android.png" width="260" alt="Download for Android"></a>
-  &nbsp;&nbsp;
   <a href="https://vela-ai-turbo-4.vercel.app/vbox.html"><img src="assets/download-ios.png" width="260" alt="Download for iOS"></a>
 </p>
 
