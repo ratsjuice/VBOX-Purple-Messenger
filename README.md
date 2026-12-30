@@ -25,7 +25,7 @@ Itulah VBOX.
 VBOX dirancang untuk menjadi pilihan komunikasi sehari-hari bagi individu, keluarga, teman, hingga komunitas yang menginginkan cara berkomunikasi yang praktis dan berbeda.
 
 <p align="center">
-  <img src="assets/VBOX Messenger_ Pengalaman Terhubung Lebih Cerdas" width="100%" alt="VBOX Messenger_ Pengalaman Terhubung Lebih Cerdas">
+  <img src="assets/VBOX Messenger Pengalaman Terhubung Lebih Cerdas.png" width="100%" alt="VBOX Messenger Pengalaman Terhubung Lebih Cerdas.png">
 </p>
 
 ### ⭐ KEY FEATURES
