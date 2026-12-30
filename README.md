@@ -236,6 +236,8 @@ Ini adalah langkah menuju ekosistem komunikasi yang lebih fleksibel.
 **No Phone Number. No SIM Card. Just Your PIN & Internet.**
 
 Built with 💜 by Thio Putu Adham 
+
 **VELARION**
+https://vela-ai-turbo-4.vercel.app/
 
 *Your Connection. Your Identity. Your VBOX.*
