@@ -9,9 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ratsjuice/vbox-ota/releases/latest"><img src="https://img.shields.io/github/v/release/ratsjuice/vbox-ota?label=Versi%20terbaru&color=7c3aed" alt="Versi terbaru"></a>
-  <br>
-  <a href="#cara-pasang-android">Cara pasang di Android</a> · <a href="#cara-pasang-iphone">Cara pasang di iPhone</a>
+  <a href="#cara-pasang-android">Cara pasang di Android</a> · <a href="#cara-pasang-iphone">Cara pasang di iPhone</a> · <a href="https://github.com/ratsjuice/vbox-ota/releases/latest">Versi terbaru</a>
 </p>
 
 # 💜 VBOX PURPLE MESSENGER
