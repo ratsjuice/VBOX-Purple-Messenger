@@ -1,1 +1,189 @@
-# vbox-ota
+# 💜 VBOX PURPLE MESSENGER
+
+### A New Way to Connect. No Phone Number Required.
+
+**VBOX Purple Messenger** adalah aplikasi komunikasi modern dari ekosistem **Velarion**, yang menghadirkan pengalaman berkirim pesan, komunikasi grup, panggilan suara dan video, serta integrasi AI dalam satu platform.
+
+Terinspirasi dari kemudahan WhatsApp dan sistem pertemanan berbasis PIN khas BlackBerry Messenger (BBM), VBOX menghadirkan pendekatan komunikasi yang lebih praktis: **cukup menggunakan PIN untuk saling terhubung, tanpa perlu membagikan nomor telepon.**
+
+Tidak perlu kartu SIM. Tidak perlu nomor HP untuk mencari teman. Cukup koneksi internet dan akun VBOX, kamu sudah bisa mulai membangun koneksi.
+
+> 💜 **YOUR IDENTITY IS YOUR PIN. NOT YOUR PHONE NUMBER.**
+
+---
+
+## 🚀 WHY VBOX?
+
+Bayangkan kemudahan WhatsApp bertemu dengan nostalgia BlackBerry Messenger, kemudian dilengkapi asisten AI yang bisa ikut hadir dalam percakapan.
+
+Itulah VBOX.
+
+VBOX dirancang untuk menjadi pilihan komunikasi sehari-hari bagi individu, keluarga, teman, hingga komunitas yang menginginkan cara berkomunikasi yang praktis dan berbeda.
+
+### ⭐ KEY FEATURES
+
+**1. 🔑 PIN-BASED CONNECTION — NO PHONE NUMBER REQUIRED**
+
+Lupakan keharusan bertukar nomor telepon.
+
+- Setiap pengguna memiliki PIN VBOX 6 digit.
+- Tambahkan teman hanya dengan memasukkan PIN.
+- Bagikan PIN untuk menerima undangan pertemanan.
+- Scan barcode teman untuk terhubung lebih cepat.
+- PIN menjadi identitas kontak permanen di VBOX.
+
+**Tidak perlu nomor HP. Tidak perlu kartu SIM. Cukup internet!**
+
+**2. 💬 PRIVATE & PERSONAL CHAT**
+
+Nikmati pengalaman percakapan pribadi dengan fitur:
+
+- Chat antar pengguna.
+- Membalas pesan secara langsung.
+- Mengirim gambar dan video.
+- Berbagi dokumen.
+- Mengelola dan menghapus pesan.
+- Foto profil pengguna.
+
+**3. 👥 GROUP MESSENGER**
+
+Buat ruang komunikasi bersama untuk keluarga, teman, maupun pekerjaan.
+
+- Membuat grup sendiri.
+- Mengundang anggota menggunakan sistem kontak VBOX.
+- Mengatur nama dan foto grup.
+- Menambahkan anggota baru.
+- Mengelola informasi grup.
+- Mengundang Vela AI ke dalam grup.
+
+**4. 📞 VOICE & VIDEO CALL**
+
+Tetap terhubung lebih dekat melalui fitur komunikasi langsung.
+
+- Panggilan suara.
+- Panggilan video.
+- Kontrol mikrofon dan speaker.
+- Mengaktifkan atau menonaktifkan kamera.
+- Mengganti kamera depan dan belakang.
+
+**5. 🤖 VELA AI INTEGRATION**
+
+Salah satu keunikan VBOX adalah integrasinya dengan Vela AI dari ekosistem Velarion.
+
+Vela bukan sekadar kontak biasa. Ia merupakan asisten AI yang dapat diajak berdiskusi melalui chat pribadi maupun diundang ke dalam grup.
+
+- Chat langsung dengan @vela.
+- Mengundang Vela AI ke grup.
+- Berdiskusi dan mendapatkan bantuan AI.
+- Menghadirkan pengalaman komunikasi manusia dan AI dalam satu ruang percakapan.
+
+**6. 💾 CHAT BACKUP & RESTORE**
+
+Riwayat percakapan dapat dicadangkan dan dipulihkan melalui fitur backup.
+
+- Backup percakapan.
+- Restore riwayat chat.
+- Penyimpanan backup secara lokal di memori perangkat.
+
+**7. 🔔 NOTIFICATION & CALL SETTINGS**
+
+Atur pengalaman komunikasi sesuai kebutuhan perangkat.
+
+- Aktivasi notifikasi.
+- Pengaturan nada dering.
+- Pengaturan izin panggilan.
+- Pengaturan notifikasi layar kunci.
+
+**8. 🔄 MANUAL OTA UPDATE**
+
+VBOX menyediakan mekanisme pemeriksaan pembaruan aplikasi melalui GitHub CDN sehingga pengguna dapat memeriksa rilis terbaru langsung dari aplikasi.
+
+---
+
+## 💜 WHAT MAKES VBOX DIFFERENT?
+
+| Feature | VBOX |
+|---|---|
+| Registrasi tanpa nomor HP | ✅ |
+| Tidak membutuhkan kartu SIM | ✅ |
+| PIN kontak 6 digit | ✅ |
+| Undang teman menggunakan PIN | ✅ |
+| Scan barcode teman | ✅ |
+| Private Chat | ✅ |
+| Group Chat | ✅ |
+| Image, Video & Document | ✅ |
+| Voice Call | ✅ |
+| Video Call | ✅ |
+| Integrasi Vela AI | ✅ |
+| Backup & Restore Chat | ✅ |
+| Manual OTA Update | ✅ |
+
+---
+
+## 🔥 THE BBM EXPERIENCE, REIMAGINED.
+
+Masih ingat masa ketika kita bertukar PIN untuk menambahkan teman?
+
+VBOX membawa kembali konsep tersebut dengan pendekatan yang lebih modern.
+
+Tidak perlu bertanya nomor WhatsApp.
+Tidak perlu membagikan nomor pribadi.
+Tidak perlu kartu perdana.
+
+Cukup bagikan PIN VBOX kamu.
+
+Teman memasukkan PIN atau memindai barcode, menerima undangan, dan kalian bisa mulai berkomunikasi.
+
+**Simple. Personal. Connected.**
+
+---
+
+## 🌐 WHO IS VBOX FOR?
+
+VBOX dapat menjadi pilihan komunikasi untuk:
+
+- 👨‍👩‍👧‍👦 **Families:** Ruang komunikasi keluarga yang lebih praktis.
+- 👫 **Friends:** Terhubung dengan teman menggunakan PIN.
+- 🏢 **Teams:** Membuat grup komunikasi untuk koordinasi.
+- 🌍 **Communities:** Membangun koneksi tanpa harus bertukar nomor HP.
+- 🤖 **AI Enthusiasts:** Menjelajahi pengalaman komunikasi yang terintegrasi dengan AI.
+
+---
+
+## ⚡ HOW TO GET STARTED
+
+1. Buka aplikasi VBOX Purple Messenger.
+2. Buat akun baru atau masuk menggunakan akun yang tersedia.
+3. Selesaikan proses aktivasi VBOX.
+4. Temukan PIN 6 digit milikmu melalui menu Pengaturan.
+5. Bagikan PIN kepada teman.
+6. Masukkan PIN teman atau scan barcode untuk mengirim undangan.
+7. Mulai chatting, membuat grup, atau menghubungi @vela.
+
+**That's it! You're connected.**
+
+---
+
+## 💜 OUR VISION
+
+Kami percaya komunikasi seharusnya tidak dibatasi oleh nomor telepon.
+
+Setiap orang berhak memiliki identitas digital untuk membangun koneksi, berinteraksi, berbagi cerita, dan menciptakan komunitasnya sendiri.
+
+VBOX hadir dengan membawa kembali kesederhanaan sistem PIN, menggabungkannya dengan pengalaman messenger modern, serta membuka kemungkinan baru melalui integrasi Artificial Intelligence.
+
+Bukan sekadar aplikasi pesan.
+
+Ini adalah langkah menuju ekosistem komunikasi yang lebih fleksibel.
+
+---
+
+# 💜 VBOX PURPLE MESSENGER
+
+### CONNECT WITHOUT NUMBERS. COMMUNICATE WITHOUT LIMITS.
+
+**No Phone Number. No SIM Card. Just Your PIN & Internet.**
+
+Built with 💜 by **VELARION**
+
+*Your Connection. Your Identity. Your VBOX.*
