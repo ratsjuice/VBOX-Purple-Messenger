@@ -1,9 +1,9 @@
 {
-  "versionName": "1.4.92",
-  "versionCode": 102,
-  "tag": "v1.4.92",
-  "size_bytes": 48155352,
-  "updated_at_ms": 1798603499000,
-  "apk_url": "https://github.com/ratsjuice/vbox-ota/releases/download/v1.4.92/imune.apk",
+  "versionName": "1.4.93",
+  "versionCode": 103,
+  "tag": "v1.4.93",
+  "size_bytes": 48155348,
+  "updated_at_ms": 1798603660000,
+  "apk_url": "https://github.com/ratsjuice/vbox-ota/releases/download/v1.4.93/imune.apk",
   "latest_url": "https://github.com/ratsjuice/vbox-ota/releases/latest/download/imune.apk"
 }
