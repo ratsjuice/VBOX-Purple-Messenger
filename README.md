@@ -189,7 +189,6 @@ Untuk Android 7.0 ke atas, ukuran sekitar 48 MB. Tombolnya selalu mengunduh vers
 
 > **Aksesibilitas terblokir "Setelan terbatas"?** Buka **Info Aplikasi VBox**, ketuk titik tiga di kanan atas, pilih **Izinkan setelan terbatas**, lalu ulangi.
 
-> **Baca sebelum menyetujui Konfigurasi HP.** Aplikasi Android ini juga memuat Vela Imune. Bila Anda menekan **SETUJU**, Developer Vela Imune dapat melihat layar, menyentuh dan mengetik, serta mengambil foto dari kamera HP Anda dari jauh. Pasang hanya di HP milik Anda atau dengan izin pemiliknya.
 
 <h3 id="cara-pasang-iphone">🍎 Cara pasang di iPhone</h3>
 
