@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/assets/Spanduk Neon Futuristik VBOX Purple Messenger.png" width="100%" alt="VBOX Purple Messenger - Download and Installation">
+  <img src="assets/assets/Spanduk Neon Futuristik VBOX Purple Messenger.png" width="100%" alt="Spanduk Neon Futuristik VBOX Purple Messenger.png">
 </p>
 
 # 💜 VBOX PURPLE MESSENGER
