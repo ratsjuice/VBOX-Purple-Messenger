@@ -235,6 +235,7 @@ Ini adalah langkah menuju ekosistem komunikasi yang lebih fleksibel.
 
 **No Phone Number. No SIM Card. Just Your PIN & Internet.**
 
-Built with 💜 by **VELARION**
+Built with 💜 by Thio Putu Adham 
+**VELARION**
 
 *Your Connection. Your Identity. Your VBOX.*
