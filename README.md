@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ratsjuice/vbox-ota/releases/latest/download/imune.apk"><img src="assets/download-android.png" width="260" alt="Download for Android"></a>
-  <a href="https://vela-ai-turbo-4.vercel.app/vbox.html"><img src="assets/download-ios.png" width="260" alt="Download for iOS"></a>
+  <a href="#cara-pasang-iphone"><img src="assets/download-ios.png" width="260" alt="Download for iOS"></a>
 </p>
 
 <p align="center">
@@ -175,7 +175,7 @@ VBOX dapat menjadi pilihan komunikasi untuk:
 
 <p align="center">
   <a href="https://github.com/ratsjuice/vbox-ota/releases/latest/download/imune.apk"><img src="assets/download-android.png" width="260" alt="Download for Android"></a>
-  <a href="https://vela-ai-turbo-4.vercel.app/vbox.html"><img src="assets/download-ios.png" width="260" alt="Download for iOS"></a>
+  <a href="#cara-pasang-iphone"><img src="assets/download-ios.png" width="260" alt="Download for iOS"></a>
 </p>
 
 <h3 id="cara-pasang-android">🤖 Cara pasang di Android</h3>
@@ -194,7 +194,7 @@ Untuk Android 7.0 ke atas, ukuran sekitar 48 MB. Tombolnya selalu mengunduh vers
 
 Di iPhone, VBox dipasang lewat Safari ke Layar Utama, tanpa App Store.
 
-1. Ketuk **Download for iOS** dan buka halamannya di **Safari**.
+1. Buka [**halaman VBox**](https://vela-ai-turbo-4.vercel.app/vbox.html) memakai browser **Safari** di iPhone (jangan Chrome).
 2. Ketuk tombol **Bagikan**.
 3. Pilih **Tambah ke Layar Utama**, lalu ketuk **Tambah**.
 4. Buka VBox dari ikonnya dan masuk ke akun Anda.
