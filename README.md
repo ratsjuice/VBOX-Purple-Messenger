@@ -150,6 +150,10 @@ VBOX dapat menjadi pilihan komunikasi untuk:
 
 ---
 
+## 03 — Download & Installation
+
+\<p align="center">   \<img src="assets/vbox-installation.png" width="100%" alt="VBOX Purple Messenger - Download and Installation"> \</p>
+
 ## ⚡ HOW TO GET STARTED
 
 1. Buka aplikasi VBOX Purple Messenger.
