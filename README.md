@@ -24,6 +24,10 @@ Itulah VBOX.
 
 VBOX dirancang untuk menjadi pilihan komunikasi sehari-hari bagi individu, keluarga, teman, hingga komunitas yang menginginkan cara berkomunikasi yang praktis dan berbeda.
 
+<p align="center">
+  <img src="assets/VBOX Messenger_ Pengalaman Terhubung Lebih Cerdas" width="100%" alt="VBOX Messenger_ Pengalaman Terhubung Lebih Cerdas">
+</p>
+
 ### ⭐ KEY FEATURES
 
 **1. 🔑 PIN-BASED CONNECTION — NO PHONE NUMBER REQUIRED**
@@ -157,7 +161,7 @@ VBOX dapat menjadi pilihan komunikasi untuk:
 ## 03 — Download & Installation
 
 <p align="center">
-  <img src="assets/assets/Spanduk Neon Futuristik VBOX Purple Messenger.png" width="100%" alt="VBOX Purple Messenger - Download and Installation">
+  <img src="assets/Spanduk Neon Futuristik VBOX Purple Messenger.png" width="100%" alt="Spanduk Neon Futuristik VBOX Purple Messenger.png">
 </p>
 
 ## ⚡ HOW TO GET STARTED
