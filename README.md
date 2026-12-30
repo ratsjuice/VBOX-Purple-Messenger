@@ -170,7 +170,7 @@ VBOX dapat menjadi pilihan komunikasi untuk:
 ## 03 — Download & Installation
 
 <p align="center">
-  <img src="assets/Spanduk Neon Futuristik VBOX Purple Messenger.png" width="100%" alt="Spanduk Neon Futuristik VBOX Purple Messenger.png">
+  <img src="assets/Spanduk Neon VBOX Purple Messenger.png" width="100%" alt="Spanduk Neon VBOX Purple Messenger.png">
 </p>
 
 <p align="center">
