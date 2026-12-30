@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/assets/VBOX Purple Messenger Futuristik.png" width="100%" alt="VBOX Purple Messenger Futuristik.png">
+  <img src="assets/VBOX Purple Messenger Futuristik.png" width="100%" alt="VBOX Purple Messenger Futuristik.png">
 </p>
 
 # 💜 VBOX PURPLE MESSENGER
